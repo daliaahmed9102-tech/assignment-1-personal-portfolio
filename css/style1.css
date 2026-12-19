@@ -1,0 +1,90 @@
+.page{
+    background-color: rgb(240, 237, 237);
+}
+.container{
+    width:80%;
+    margin: auto;
+     margin-bottom:15px
+}
+.blueBackground{
+    background-color: rgb(44, 86, 126);
+}
+.whiteBackgroung{
+    background-color: white;
+}
+.text_center{ text-align: center;}
+.maintext_color{ color: white;}
+.subtext_color{ color: rgb(44, 86, 126);}
+.border-radius
+{  border-radius:15px;}
+.clear_fix
+{clear: both;}
+/*start styling sec1*/
+.container .section1
+{ padding: 20px;
+ margin-bottom:15px;}
+.container .section1 .section1_buttons
+{padding: 5px;
+margin:5px;}
+/*end styling sec1*/
+/*start styling sec2*/
+.container .section2
+{
+    padding: 20px;
+     margin-bottom:15px;
+}
+.container .section2  img{
+    width:20%;
+    border-radius:50%;
+    float:left;
+    margin-right:20px;
+}
+
+.container .section2 .section2_items .section2_button 
+{
+    padding: 10px;
+    border-radius: 10px;
+}
+/*end styling sec2*/
+/*start styling sec3*/
+.container .section3
+{
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom:15px;
+}
+
+.container .section3 .section3_items .section3_subsection
+{float:left;
+    width: 25%;
+} 
+/*end styling sec3*/
+/*start styling sec4*/
+.container .section4 {
+ padding: 20px;
+ margin-bottom:15px;
+}
+.container .section4 .section4_subsection
+{
+ border-left: 4px solid rgb(44, 86, 126);
+}
+.container .section4 .section4_subsection img
+{
+    width:5%;
+    border-radius:50%; 
+    float:left;
+    margin-right:15px;
+}
+/*end styling sec4*/
+/*start styling sec5*/
+.container .section5
+{
+    padding: 20px;
+    margin-bottom:15px;
+}
+.container .section5 button
+{
+     background-color: rgb(44, 86, 126);
+     border-radius:15px;
+}
+
